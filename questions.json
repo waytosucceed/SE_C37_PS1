@@ -1,0 +1,234 @@
+{
+  "heading": "Symmetries",
+  "topics": [
+    {
+      "heading": "Symmetries",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Choose the correct statement about the given figure:<br><img width='35%' src='./assests/images/question/1.png'><br>Statement 1: It has no line of symmetry.<br>Statement 2: It has 1 line of symmetry.<br>Statement 3: It has 2 lines of symmetry.<br>Statement 4: It has 3 lines of symmetry.",
+    "options": [
+      { "text": "Statement 1" },
+      { "text": "Statement 2" },
+      { "text": "Statement 3" },
+      { "text": "Statement 4" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": "Olivia is trying to find how many letters in the word LEVEL have at least one line of symmetry.",
+    "options": [
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" },
+      { "text": "5" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Determine the number of lines of symmetry for the given quadrilateral:<br><img width='35%' src='./assests/images/question/2.png'>",
+    "options": [
+      { "text": "0" },
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "Arjun has the number 121 on his test paper. How many digits here have exactly one line of symmetry?",
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "None" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "How many lines of symmetry does the given figure have?<br><img width='35%' src='./assests/images/question/3.png'>",
+    "options": [
+      { "text": "4" },
+      { "text": "3" },
+      { "text": "2" },
+      { "text": "1" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": "Olivia is trying to find out how many letters in her name have exactly one line of symmetry. Help her to find the number of letters in the name \"OLIVIA\" that have exactly one line of symmetry.",
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "Emma writes the word MOM in her notebook. How many letters here have a vertical line of symmetry?",
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "None" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "The number of lines of symmetry of the given grid is:<br><img width='35%' src='./assests/images/question/4.png'>",
+    "options": [
+      { "text": "3" },
+      { "text": "2" },
+      { "text": "1" },
+      { "text": "0" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": "How many letters in the given word have an axis of symmetry (vertical or horizontal)?<br>\"MIRROR\"",
+    "options": [
+      { "text": "0" },
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": "A student drew the digits 808. Which digit has two lines of symmetry?",
+    "options": [
+      { "text": "0" },
+      { "text": "8" },
+      { "text": "Both" },
+      { "text": "None" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": "Choose the correct statement about the regular pentagon:<br>Statement 1: It has 5 lines of symmetry.<br>Statement 2: It has 10 lines of symmetry.<br>Statement 3: It has 15 lines of symmetry.<br>Statement 4: It has 0 lines of symmetry.",
+    "options": [
+      { "text": "Statement 1" },
+      { "text": "Statement 2" },
+      { "text": "Statement 3" },
+      { "text": "Statement 4" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "Choose the correct statement about the given figure:<br><img width='35%' src='./assests/images/question/5.png'><br>Statement 1: It has 0 line of symmetry.<br>Statement 2: It has 1 line of symmetry.<br>Statement 3: It has 2 lines of symmetry.<br>Statement 4: It has 4 lines of symmetry.",
+    "options": [
+      { "text": "Statement 1" },
+      { "text": "Statement 2" },
+      { "text": "Statement 3" },
+      { "text": "Statement 4" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": "Observe the given figure carefully and determine the number of lines of symmetry:<br><img width='35%' src='./assests/images/question/6.png'>",
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "Choose the correct statement about the given figure:<br><img width='30%' src='./assests/images/question/7.png'><br>Statement 1: It has 4 lines of symmetry.<br>Statement 2: It has 6 lines of symmetry.<br>Statement 3: It has 12 lines of symmetry.<br>Statement 4: It has 18 lines of symmetry.",
+    "options": [
+      { "text": "Statement 1" },
+      { "text": "Statement 2" },
+      { "text": "Statement 3" },
+      { "text": "Statement 4" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "Noah looks at the word WOW. How many letters here have only a vertical line of symmetry?",
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "None" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "Choose the correct statement about the given figure:<br><img width='25%' src='./assests/images/question/8.png'><br>Statement 1: It has no line of symmetry.<br>Statement 2: It has 1 line of symmetry.<br>Statement 3: It has 2 lines of symmetry.<br>Statement 4: It has 3 lines of symmetry.",
+    "options": [
+      { "text": "Statement 1" },
+      { "text": "Statement 2" },
+      { "text": "Statement 3" },
+      { "text": "Statement 4" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": "Noah loves drawing butterflies. He wants to create a perfectly symmetrical butterfly by ensuring its wings are identical on both sides. If Noah draws a butterfly with exactly one line of symmetry, where would it be located?",
+    "options": [
+      { "text": "Across the middle, horizontally" },
+      { "text": "Through the center, vertically" },
+      { "text": "Diagonally from one wingtip to the other" },
+      { "text": "No line of symmetry exists" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": "Choose the correct statement about the given figure:<br><img width='35%' src='./assests/images/question/9.png'><br>Statement 1: It has 4 lines of symmetry.<br>Statement 2: It has 1 line of symmetry.<br>Statement 3: It has a vertical line of symmetry.",
+    "options": [
+      { "text": "Statement 1" },
+      { "text": "Statement 2" },
+      { "text": "Statement 3" },
+      { "text": "Statement 2 and 3" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 19,
+    "question": "Shade one square so the given grid will have a rotational symmetry of order 2:<br><img width='35%' src='./assests/images/question/10.png'>",
+    "options": [
+      { "text": "Shade A" },
+      { "text": "Shade B" },
+      { "text": "Shade C" },
+      { "text": "Shade D" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": "The given shape is reflected twice across the vertical line of symmetry, then reflected once across the diagonal line of symmetry (AC). What will be the final image of the shape?<br><img width='35%' src='./assests/images/question/11.png'>",
+    "options": [
+      { "image": "./assests/images/option/1.png" },
+      { "image": "./assests/images/option/2.png" },
+      { "image": "./assests/images/option/3.png" },
+      { "image": "./assests/images/option/4.png" }
+    ],
+    "answer": 2
+  }
+]
+
+      
+      
+       
+    }
+  ]
+}
